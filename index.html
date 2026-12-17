@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            padding: 50px 15px;
+        }
+
+        h1 {
+            color: #00e5ff;
+        }
+
+        button {
+            background: #00e5ff;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+
+        #counter {
+            font-size: 40px;
+            color: #00e5ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website!</h1>
+
+    <p>I'm learning web development.</p>
+
+    <h2>Explore My Website</h2>
+
+    <p>Button clicks:</p>
+
+    <div id="counter">0</div>
+
+    <button onclick="countClicks()">
+        Click Me!
+    </button>
+
+    <script>
+        let clicks = 0;
+
+        function countClicks() {
+            clicks++;
+            document.getElementById("counter").innerText = clicks;
+        }
+    </script>
+
+</body>
+</html>
+0
